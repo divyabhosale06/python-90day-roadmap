@@ -26,4 +26,9 @@
 # print(a)
 # type(a)
 
-print(0xFF)
+#print(0xFF) -- for binary NUM   output ---> 255 hexadecimal num
+# 0b or 0B binary , 0o or 0O ocatal, 0x or 0X hexadecimal
+
+
+
+
